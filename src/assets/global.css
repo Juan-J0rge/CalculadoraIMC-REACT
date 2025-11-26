@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ======== CONTAINER CENTRAL ======== */
+.container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* ======== CABEÇALHO ======== */
+header {
+  background: #4a90e2;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 12px 12px 0 0;
+}
+
+/* ======== FORMULÁRIO ======== */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px;
+}
+
+form label {
+  font-weight: bold;
+}
+
+form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  width: 100%;
+}
+
+button {
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+  transition: 0.2s;
+}
+
+/* Botão azul */
+button[type="submit"] {
+  background: #4a90e2;
+  color: white;
+}
+
+button[type="submit"]:hover {
+  background: #357ABD;
+}
+
+/* Botão vermelho */
+button[type="button"] {
+  background: #e94f4f;
+  color: white;
+}
+
+button[type="button"]:hover {
+  background: #c63d3d;
+}
+
+/* ======== RESULTADO ======== */
+h3 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+p {
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+ul {
+  margin-top: 15px;
+  padding-left: 20px;
+}
+
+ul li {
+  margin-bottom: 5px;
+}
